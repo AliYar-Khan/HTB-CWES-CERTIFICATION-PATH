@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "16 File Inclusion/2 File Disclosure/3 Basic Bypasses.md",
+                "file": "16 File Inclusion/5 Skill Assessment/11 Skill Assessment - File Inclusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3 Basic Bypasses"
+              "title": "11 Skill Assessment - File Inclusion"
             }
           }
         ]
@@ -190,17 +190,17 @@
   },
   "active": "65c57641ec9e20ef",
   "lastOpenFiles": [
-    "16 File Inclusion/2 File Disclosure/4 PHP Filters.md",
+    "16 File Inclusion/3 Remote code execution/6 Remote File Inclusion (RFI).md",
     "16 File Inclusion/2 File Disclosure/3 Basic Bypasses.md",
     "16 File Inclusion/2 File Disclosure/2 Local File Inclusion (LFI).md",
-    "16 File Inclusion/1 Introduction/1 Intro to File Inclusions.md",
-    "16 File Inclusion/4 Automation and Prevention/10 File Inclusion Prevention.md",
+    "16 File Inclusion/3 Remote code execution/7 LFI and File Uploads.md",
+    "16 File Inclusion/3 Remote code execution/5 PHP Wrappers.md",
     "16 File Inclusion/5 Skill Assessment/11 Skill Assessment - File Inclusion.md",
+    "16 File Inclusion/4 Automation and Prevention/10 File Inclusion Prevention.md",
     "16 File Inclusion/4 Automation and Prevention/9 Automated Scanning.md",
     "16 File Inclusion/3 Remote code execution/8 Log Poisoning.md",
-    "16 File Inclusion/3 Remote code execution/7 LFI and File Uploads.md",
-    "16 File Inclusion/3 Remote code execution/6 Remote File Inclusion (RFI).md",
-    "16 File Inclusion/3 Remote code execution/5 PHP Wrappers.md",
+    "16 File Inclusion/2 File Disclosure/4 PHP Filters.md",
+    "16 File Inclusion/1 Introduction/1 Intro to File Inclusions.md",
     "15 Web Attacks/5 Skill Assessment/18 Web Attacks Skill Assessment.md",
     "16 File Inclusion/5 Skill Assessment",
     "16 File Inclusion/4 Automation and Prevention",
